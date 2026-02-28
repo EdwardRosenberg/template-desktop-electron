@@ -1,0 +1,25 @@
+{
+  "name": "hello-world-electron",
+  "version": "0.1.0",
+  "description": "Hello World Electron Desktop Application",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint . --ext .js,.mjs",
+    "lint:fix": "eslint . --ext .js,.mjs --fix",
+    "build": "electron-builder --win",
+    "build:dir": "electron-builder --win --dir"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.0",
+    "eslint": "^9.18.0",
+    "vitest": "^3.1.0",
+    "@electron/rebuild": "^3.7.0"
+  }
+}
+

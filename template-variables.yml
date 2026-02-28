@@ -1,0 +1,35 @@
+# template-variables.yml
+# Defines the variables that the create-project scaffolding workflow substitutes
+# when creating a new project from this archetype template.
+
+variables:
+  projectName:
+    description: "npm package name (lowercase, hyphens allowed)"
+    default: "hello-world-electron"
+    required: true
+    files:
+      - package.json
+      - electron-builder.yml
+
+  productName:
+    description: "Human-readable application name shown in the title bar and installer"
+    default: "Hello World"
+    required: true
+    files:
+      - electron-builder.yml
+      - src/renderer/index.html
+
+  appId:
+    description: "Reverse-domain application identifier (e.g., com.company.appname)"
+    default: "com.example.helloworld"
+    required: true
+    files:
+      - electron-builder.yml
+
+  serviceDescription:
+    description: "Short description of the application for package.json"
+    default: "Hello World Electron Desktop Application"
+    required: false
+    files:
+      - package.json
+
